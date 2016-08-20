@@ -31,3 +31,32 @@ param=-t 'md5sum %S' -e /bin/wslbridge.exe -t bash -c 'md5sum %S; read -n1 -r'
 ```
 
 And bind em_md5sum to S+s in wincmd.ini -> [Shortcuts].
+
+## Run commands on the current file and show results in lister
+
+If I want to run ffprobe on video files, and see result in lister.
+
+Install AnyCmd plugin: http://totalcmd.net/plugring/anycmd.html
+
+Write a look.sh in wlx/anycmd:
+```
+filename="$(echo /mnt/$@ | tr '\\' '/'|tr -d ':')"
+    
+ffprobe -hide_banner "$filename" 2>&1 \
+    | fold -w 58 -s \
+    | iconv -f utf-8 -t gbk -c
+```
+
+Edit anycmd.ini:
+```
+[AnyCmd]
+DetectString=TRUE
+; 32 bit TC 
+command=c:\windows\sysnative\bash /mnt/c/path/to/totalcmd/plugins/wlx/anycmd/look.sh "%s"
+; 64 bit TC
+command=c:\windows\system32\bash /mnt/c/path/to/totalcmd/plugins/wlx/anycmd/look.sh "%s"
+
+; Note %COMMANDER_PATH%\plugins\wlx\anycmd\look.sh is not work.
+
+Stream=3
+```
