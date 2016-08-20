@@ -41,7 +41,8 @@ Install AnyCmd plugin: http://totalcmd.net/plugring/anycmd.html
 Write a look.sh in wlx/anycmd:
 ```
 filename="$(echo /mnt/$@ | tr '\\' '/'|tr -d ':')"
-    
+
+# Use iconv in a Chinese version of windows.
 ffprobe -hide_banner "$filename" 2>&1 \
     | fold -w 58 -s \
     | iconv -f utf-8 -t gbk -c
