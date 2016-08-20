@@ -1,4 +1,4 @@
-Right click title bar -> `Options..` -> `Looks`, drag and drop theme files to `Theme` edit box, apply or save.
+Right click title bar -> `Options..` -> `Looks`, drag and drop local theme files to `Theme` edit box, apply or save.
 
 Theme files:
 
