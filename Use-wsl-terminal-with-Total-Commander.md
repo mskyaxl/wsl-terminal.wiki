@@ -3,7 +3,7 @@
 Add this to usercmd.ini:
 ```
 [em_open_wsl]
-cmd=c:\path\to\wsl-terminal\open-wsl.exe
+cmd=c:\path\to\wsl-terminal\open-wsl
 ```
 
 And bind a shortcut in wincmd.ini:
@@ -26,8 +26,8 @@ Open Configuration dialog, Operation -> Edit/View, select vim.exe as Viewer(F3) 
 If I want to run md5sum command to selected files when I press shift + s, Add this to usercmd.ini:
 ```
 [em_md5sum]
-cmd=c:\path\to\wsl-terminal\bin\mintty.exe
-param=-t 'md5sum %S' -e /bin/wslbridge.exe -t bash -c 'md5sum %S; read -n1 -r'
+cmd=c:\path\to\wsl-terminal\bin\mintty
+param=-t 'md5sum %S' -e /bin/wslbridge -t bash -c 'md5sum %S; read -n1 -r'
 ```
 
 And bind em_md5sum to S+s in wincmd.ini -> [Shortcuts].
