@@ -53,10 +53,11 @@ Edit anycmd.ini:
 [AnyCmd]
 DetectString=TRUE
 ; 32 bit TC 
-command=c:\windows\sysnative\bash /mnt/c/path/to/totalcmd/plugins/wlx/anycmd/look.sh "%s"
+command=c:\windows\sysnative\bash /mnt/c/totalcmd/plugins/wlx/anycmd/look.sh "%s"
 ; 64 bit TC
-command=c:\windows\system32\bash /mnt/c/path/to/totalcmd/plugins/wlx/anycmd/look.sh "%s"
+command=c:\windows\system32\bash /mnt/c/totalcmd/plugins/wlx/anycmd/look.sh "%s"
 
+; TC path need to be changed.
 ; Note %COMMANDER_PATH%\plugins\wlx\anycmd\look.sh is not work.
 
 Stream=3
