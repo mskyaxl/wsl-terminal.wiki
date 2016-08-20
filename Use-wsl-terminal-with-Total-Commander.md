@@ -26,7 +26,7 @@ Open Configuration dialog, Operation -> Edit/View, select vim.exe as Viewer(F3) 
 If I want to run md5sum command to selected files when I press shift + s, Add this to usercmd.ini:
 ```
 [em_md5sum]
-cmd=c:\path\to\wsl-terminal\bin\mintty
+cmd=c:\path\to\wsl-terminal\bin\mintty.exe
 param=-t 'md5sum %S' -e /bin/wslbridge.exe -t bash -c 'md5sum %S; read -n1 -r'
 ```
 
