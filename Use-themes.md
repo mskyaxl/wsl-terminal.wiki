@@ -2,6 +2,8 @@ Theme files are placed in `etc/themes`.
 
 Right click title bar -> `Options..` -> `Looks`, drag and drop theme files to `Theme` edit box, apply or save.
 
+![](https://raw.githubusercontent.com/wiki/goreliu/wsl-terminal/images/change_theme.png)
+
 More theme files:
 
 https://github.com/geoffstokes/base16-mintty
