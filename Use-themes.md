@@ -1,8 +1,9 @@
-Theme files are placed in `etc/themes`.
+Theme files are placed in `usr/share/mintty/themes`.
 
-Right click title bar -> `Options..` -> `Looks`, drag and drop theme files to `Theme` edit box, then `Apply` or `Save`.
 
-![](https://raw.githubusercontent.com/wiki/goreliu/wsl-terminal/images/change_theme.png)
+Right click title bar -> `Options..` -> `Looks`, select `Theme`, then `Apply` or `Save`.
+
+If theme files are not in `usr/share/mintty/themes`, drag and drop theme files to `Theme` edit box, then `Apply` or `Save`.
 
 [Some Screenshots.](https://github.com/goreliu/wsl-terminal/wiki/Screenshots)
 
