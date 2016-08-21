@@ -1,5 +1,7 @@
 Default theme:
 
+![](images/wsl-terminal-1.png)
+
 ![](images/default-theme.png)
 
 base16-bright:
