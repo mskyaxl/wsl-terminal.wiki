@@ -38,4 +38,4 @@ base16-solarized-dark:
 
 ![](images/base16-solarized-dark.png)
 
-More theme filess are in `etc/themes`.
+More theme files are in `etc/themes`.
