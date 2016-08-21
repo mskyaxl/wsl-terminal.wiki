@@ -4,4 +4,4 @@ Right click title bar -> `Options..` -> `Looks`, drag and drop theme files to `T
 
 ![](https://raw.githubusercontent.com/wiki/goreliu/wsl-terminal/images/change_theme.png)
 
-[Some Screenshots.](../Screenshots)
+[Some Screenshots.](https://github.com/goreliu/wsl-terminal/wiki/Screenshots)
