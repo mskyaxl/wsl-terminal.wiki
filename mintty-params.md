@@ -22,3 +22,5 @@ Options:
   -H, --help            Display help and exit
   -V, --version         Print version information and exit
 ```
+
+More details: https://cdn.rawgit.com/mintty/mintty/master/docs/mintty.1.html
