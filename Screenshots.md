@@ -39,3 +39,11 @@ base16-solarized-dark:
 ![](images/base16-solarized-dark.png)
 
 More theme files are in `etc/themes`.
+
+Download more theme files:
+
+https://github.com/geoffstokes/base16-mintty
+
+https://github.com/oumu/mintty-color-schemes
+
+https://github.com/PhilipDaniels/mintty/tree/master/themes
