@@ -3,6 +3,8 @@
 ```
 alias clip="wrun clip"
 
+#####
+
 $ echo text | clip
 
 $ cat text.txt | clip
@@ -19,5 +21,40 @@ input text
 
 ...
 ```
+
+### 3. Run Windows programs as Administrator.
+
+```
+wsudo() {
+    wstart c:/path/to/wsl-terminal/tools/runas.js "$@"
+}
+
+wsudo_ps1() {
+    wsudo powershell -NoLogo -c "\"$@;pause\""
+}
+
+
+#####
+
+$ wsudo notepad
+
+$ wsudo_ps1 ls
+```
+
+### 4. Kill Windows processes.
+
+```
+alias tasklist="wrun tasklist"
+
+wkill() {
+    wrun taskkill /f /im "$1.exe"
+}
+
+#####
+
+$ wkill notepad
+```
+
+
 
 
