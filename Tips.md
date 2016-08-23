@@ -14,6 +14,8 @@ input text
 ^D
 ```
 
+Read clipboard: use [paste.exe](http://www.c3scripts.com/tutorials/msdos/paste.html#exe).
+
 ### 2. Run powershell xx.ps1 script with ./xx.ps1.
 
 ```
