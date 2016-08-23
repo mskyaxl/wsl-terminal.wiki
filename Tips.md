@@ -206,6 +206,32 @@ $ mpv test.mp3
 $ mpv test.mp4
 ```
 
+### 9. Open explorer.exe here:
+
+```
+$ wstart .
+```
+
+Open Total Commander here:
+
+```
+lxss_pwd() {
+    local result="$(readlink -f $PWD)"
+
+    [ -n "$2" ] && result="$(readlink -f $1)"
+
+    if [ "${result:1:5}" = "/mnt/" ]; then
+        echo "${result:6:1}:${result:6}"
+    else
+        echo "$(echo c:/Users/username/AppData/Local/lxss/rootfs$result \
+            | sed 's|rootfs/home|home|g')"
+    fi
+}
+
+tc() {
+    (wrun c:/path/to/totalcmd/TOTALCMD.EXE "$(lxss_pwd "$1")" &)
+}
+```
 
 
 
