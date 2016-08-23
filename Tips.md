@@ -206,13 +206,31 @@ $ mpv test.mp3
 $ mpv test.mp4
 ```
 
-### 9. Open explorer.exe here:
+### 9. Open a direcotry in explorer.exe or Total Commander.
+
+Open in explorer.exe:
 
 ```
-$ wstart .
+start() {
+    dir_name="$(dirname "$1")"
+    base_name="$(basename "$1")"
+    [ "$dir_name" = "http:" -o "$dir_name" = "https:" ] && {
+        wstart "$@"
+        return
+    }
+
+    shift
+    cd "$dir_name" && wstart "$base_name" "$@"
+}
+
+$ start .
+
+$ start dir1/dir2
+
+$ start /mnt/c/dir
 ```
 
-Open Total Commander here:
+Open in Total Commander:
 
 ```
 lxss_pwd() {
@@ -231,6 +249,14 @@ lxss_pwd() {
 tc() {
     (wrun c:/path/to/totalcmd/TOTALCMD.EXE "$(lxss_pwd "$1")" &)
 }
+
+#####
+
+$ tc
+
+$ tc dir1/dir2
+
+$ tc /mnt/c/dir
 ```
 
 
