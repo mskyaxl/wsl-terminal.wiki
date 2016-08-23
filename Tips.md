@@ -18,7 +18,7 @@ Read clipboard: download [paste.exe](http://www.c3scripts.com/tutorials/msdos/pa
 ```
 clip() {
     [ "$1" = "-o" ] && {
-        wrun paste.exe
+        wrun c:/path/to/paste.exe
         return
     }
 
@@ -123,6 +123,28 @@ $ cmd notepad aa\ bb.txt
 $ start aa\ bb.txt
 ```
 
+Or apply a patch to wrun.c (in cbwin):
+```
+@@ -968,14 +985,15 @@ int main(int argc, char *argv[])
+         string_append(&outbash_command, "\nrun:cmd /C ");
+         break;
+     case TOOL_WSTART:
+-        string_append(&outbash_command, "\nrun:cmd /C start ");
++        string_append(&outbash_command, "\nrun:cmd /C start \"\" \"");
+         break;
+     }
+
+     bool sep = false;
+     for (int i = 0; i < argc; i++) {
+-        if (sep) string_append(&outbash_command, " ");
++        if (sep) string_append(&outbash_command, " \"");
+         string_append(&outbash_command, argv[i]);
++        if (sep || tool == TOOL_WSTART) string_append(&outbash_command, "\"");
+         sep = true;
+     }
+     string_append(&outbash_command, "\n\n");
+```
+
 ### 6. Open files (for reading) in VolFs.
 
 Apply a patch to wrun.c (in cbwin), replace `username` with yours.
@@ -169,5 +191,15 @@ bash -c "touch %*"
 
 > touch 'a b' 'c d' e f
 ```
+
+### 8. Play music and video.
+
+[Download mpv.](https://mpv.srsfckn.biz/)
+
+```
+alias mpv="wstart c:/path/app/mpv/mpv.exe"
+```
+
+
 
 
