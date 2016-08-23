@@ -55,7 +55,7 @@ wkill() {
 $ wkill notepad
 ```
 
-## 5. Open file with spaces.
+## 5. Open files with spaces in names.
 
 ```
 run() {
@@ -94,7 +94,7 @@ start() {
     cd "$dir_name" && wstart "$base_name" "$@"
 }
 
-###
+#####
 
 $ run notepad aa\ bb.txt
 
@@ -104,3 +104,37 @@ $ cmd notepad aa\ bb.txt
 
 $ start aa\ bb.txt
 ```
+
+### 5. Open files (for reading) in VolFs.
+
+Apply a patch to wrun.c (in cbwin), replace `your_username` with yours.
+
+```
+--- ../wrun.c   2016-08-23 08:14:13.943905100 +0800
++++ wrun.c      2016-08-21 08:49:57.587972700 +0800
+@@ -128,6 +128,23 @@ static char* agetcwd()
+         sz *= 2; if (sz > MY_DYNAMIC_PATH_MAX) sz = MY_DYNAMIC_PATH_MAX;
+         buf = xrealloc(buf, sz);
+     }
++
++    if (strncmp(buf, "/home/", 6) == 0) {
++        const char* rootdir = "/mnt/c/Users/your_username/AppData/Local/lxss";
++        char* newbuf = xmalloc(sz + strlen(rootdir));
++        strcpy(newbuf, rootdir);
++        strcat(newbuf, buf);
++        free(buf);
++        buf = newbuf;
++    } else if (strncmp(buf, "/mnt/", 5) != 0) {
++        const char* rootdir = "/mnt/c/Users/your_username/AppData/Local/lxss/rootfs";
++        char* newbuf = xmalloc(sz + strlen(rootdir));
++        strcpy(newbuf, rootdir);
++        strcat(newbuf, buf);
++        free(buf);
++        buf = newbuf;
++    }
++
+     return buf;
+ }
+```
+
+
