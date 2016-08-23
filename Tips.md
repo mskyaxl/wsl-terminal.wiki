@@ -55,6 +55,52 @@ wkill() {
 $ wkill notepad
 ```
 
+## 5. Open file with spaces.
 
+```
+run() {
+    local cmd arg
+    cmd="$1"
+    shift
 
+    for i in "$@"; do
+        arg=$arg' "'$i'"'
+    done
 
+    wrun $cmd $arg
+}
+
+cmd() {
+    local cmd arg
+    cmd="$1"
+    shift
+
+    for i in "$@"; do
+        arg=$arg' "'$i'"'
+    done
+
+    wcmd $cmd $arg
+}
+
+start() {
+    dir_name="$(dirname "$1")"
+    base_name="$(basename "$1")"
+    [ "$dir_name" = "http:" -o "$dir_name" = "https:" ] && {
+        wstart "$@"
+        return
+    }
+
+    shift
+    cd "$dir_name" && wstart "$base_name" "$@"
+}
+
+###
+
+$ run notepad aa\ bb.txt
+
+$ run notepad "aa bb.txt"
+
+$ cmd notepad aa\ bb.txt
+
+$ start aa\ bb.txt
+```
