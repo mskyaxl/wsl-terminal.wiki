@@ -55,7 +55,7 @@ wkill() {
 $ wkill notepad
 ```
 
-## 5. Open files with spaces in names.
+### 5. Open files with spaces in names.
 
 ```
 run() {
