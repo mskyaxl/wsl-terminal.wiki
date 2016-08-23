@@ -14,7 +14,17 @@ input text
 ^D
 ```
 
-Read clipboard: use [paste.exe](http://www.c3scripts.com/tutorials/msdos/paste.html#exe).
+Read clipboard: download [paste.exe](http://www.c3scripts.com/tutorials/msdos/paste.html#exe) and:
+```
+function clip() {
+    [ $# -eq 1 ] && {
+        wrun paste.exe
+        return
+    }
+
+    wrun clip
+}
+```
 
 ### 2. Run powershell xx.ps1 script with ./xx.ps1.
 
