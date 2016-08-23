@@ -261,5 +261,13 @@ $ tc dir1/dir2
 $ tc /mnt/c/dir
 ```
 
+### 10. Remove a file or direcotry as Administrator.
+
+```
+# Search wsudo() and lxss_pwd() in this page.
+wrm() {
+    wsudo powershell -NoLogo -c "\"cd '$(lxss_pwd)'; rm '$@' -Recurse -Force\""
+}
+```
 
 
