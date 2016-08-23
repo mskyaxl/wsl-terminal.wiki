@@ -194,10 +194,16 @@ bash -c "touch %*"
 
 ### 8. Play music and video.
 
-[Download mpv.](https://mpv.srsfckn.biz/)
+[Download mpv](https://mpv.srsfckn.biz/), and:
 
 ```
 alias mpv="wstart c:/path/app/mpv/mpv.exe"
+
+#####
+
+$ mpv test.mp3
+
+$ mpv test.mp4
 ```
 
 
