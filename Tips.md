@@ -137,4 +137,19 @@ Apply a patch to wrun.c (in cbwin), replace `username` with yours.
  }
 ```
 
+### 7. Use WSL commands in cmd.exe.
+
+```
+:: touch.bat
+@echo off
+@set PATH=%PATH%;c:\windows\Sysnative
+bash -c "touch %*"
+
+#####
+
+> touch a b c
+
+> touch 'a b' 'c d' e f
+```
+
 
