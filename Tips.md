@@ -210,20 +210,8 @@ $ mpv test.mp4
 
 Open in explorer.exe:
 
-```
-start() {
-    dir_name="$(dirname "$1")"
-    base_name="$(basename "$1")"
-    [ "$dir_name" = "http:" -o "$dir_name" = "https:" ] && {
-        wstart "$@"
-        return
-    }
-
-    shift
-    cd "$dir_name" && wstart "$base_name" "$@"
-}
-
-#####
+```  
+# Search start() in this page.
 
 $ start .
 
