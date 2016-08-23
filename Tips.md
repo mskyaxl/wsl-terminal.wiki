@@ -197,7 +197,7 @@ bash -c "touch %*"
 [Download mpv](https://mpv.srsfckn.biz/), and:
 
 ```
-alias mpv="wstart c:/path/app/mpv/mpv.exe"
+alias mpv="wstart c:/path/to/mpv/mpv.exe"
 
 #####
 
