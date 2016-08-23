@@ -107,7 +107,7 @@ $ start aa\ bb.txt
 
 ### 5. Open files (for reading) in VolFs.
 
-Apply a patch to wrun.c (in cbwin), replace `your_username` with yours.
+Apply a patch to wrun.c (in cbwin), replace `username` with yours.
 
 ```
 --- ../wrun.c   2016-08-23 08:14:13.943905100 +0800
@@ -118,14 +118,14 @@ Apply a patch to wrun.c (in cbwin), replace `your_username` with yours.
      }
 +
 +    if (strncmp(buf, "/home/", 6) == 0) {
-+        const char* rootdir = "/mnt/c/Users/your_username/AppData/Local/lxss";
++        const char* rootdir = "/mnt/c/Users/username/AppData/Local/lxss";
 +        char* newbuf = xmalloc(sz + strlen(rootdir));
 +        strcpy(newbuf, rootdir);
 +        strcat(newbuf, buf);
 +        free(buf);
 +        buf = newbuf;
 +    } else if (strncmp(buf, "/mnt/", 5) != 0) {
-+        const char* rootdir = "/mnt/c/Users/your_username/AppData/Local/lxss/rootfs";
++        const char* rootdir = "/mnt/c/Users/username/AppData/Local/lxss/rootfs";
 +        char* newbuf = xmalloc(sz + strlen(rootdir));
 +        strcpy(newbuf, rootdir);
 +        strcat(newbuf, buf);
