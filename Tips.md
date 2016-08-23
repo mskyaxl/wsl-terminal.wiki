@@ -105,7 +105,7 @@ $ cmd notepad aa\ bb.txt
 $ start aa\ bb.txt
 ```
 
-### 5. Open files (for reading) in VolFs.
+### 6. Open files (for reading) in VolFs.
 
 Apply a patch to wrun.c (in cbwin), replace `username` with yours.
 
