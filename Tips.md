@@ -16,14 +16,20 @@ input text
 
 Read clipboard: download [paste.exe](http://www.c3scripts.com/tutorials/msdos/paste.html#exe) and:
 ```
-function clip() {
-    [ $# -eq 1 ] && {
+clip() {
+    [ "$1" = "-o" ] && {
         wrun paste.exe
         return
     }
 
     wrun clip
 }
+
+#####
+
+$ clip -o
+
+$ echo text | clip
 ```
 
 ### 2. Run powershell xx.ps1 script with ./xx.ps1.
