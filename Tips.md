@@ -104,13 +104,14 @@ start() {
     dir_name="$(dirname "$1")"
     base_name="$(basename "$1")"
     [ "$dir_name" = "http:" -o "$dir_name" = "https:" ] && {
-        wstart "$@"
+        wstart '""' '"'"$@"'"'
         return
     }
 
     shift
-    cd "$dir_name" && wstart "$base_name" "$@"
+    cd "$dir_name" && wstart '""' '"'"$base_name"'"' '"'"$@"'"'
 }
+
 
 #####
 
@@ -143,6 +144,23 @@ Or apply a patch to wrun.c (in cbwin):
          sep = true;
      }
      string_append(&outbash_command, "\n\n");
+```
+
+And then:
+
+```
+alias run=wrun
+alias cmd=wcmd
+
+start() {
+    [ "${1:0:4}" = "http" -o "${1:0:4}" = "www." ] && {
+        wstart "$@"
+        return
+    }
+
+    shift
+    cd "$dir_name" && wstart "$base_name" "$@"
+}
 ```
 
 ### 6. Open files (for reading) in VolFs.
