@@ -258,4 +258,13 @@ wrm() {
 }
 ```
 
+### 11. Open a url in web browser.
+
+```
+$ wstart www.example.com
+
+$ wstart http://example.com
+
+$ wstart https://wxample.com
+```
 
