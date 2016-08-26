@@ -283,6 +283,6 @@ $ wstart www.example.com
 
 $ wstart http://example.com
 
-$ wstart https://wxample.com
+$ wstart https://example.com
 ```
 
