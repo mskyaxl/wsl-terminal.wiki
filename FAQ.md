@@ -12,6 +12,6 @@ Well, both of them are based on cygwin/mintty/wslbridge, wsltty is a project of 
 
 wsl-terminal uses a unix-like directory structure (bin,etc,doc,usr), and doesn't provide an installer. wsltty has an installer.
 
-wsl-terminal contains run-wsl-file.exe(can run any .sh/.py/.pl/.php/... script files in wsl-terminal) and vim.exe(can open any text files in vim, support Open With context menu in explorer.exe. vim.exe can be renamed to emacs.exe/nvim.exe/nano.exe/less/... to open files in emacs/nvim/nano/less/...).
+wsl-terminal contains run-wsl-file.exe(can run any .sh/.py/.pl/.php/... script files in wsl-terminal) and vim.exe(can open any text files in vim, support Open With context menu in explorer.exe. vim.exe can be renamed to emacs.exe/nvim.exe/nano.exe/less.exe/... to open files in emacs/nvim/nano/less/...).
 
 wsl-terminal will use tmux if use_tmux=1 set in etc/wsl-terminal.conf.
