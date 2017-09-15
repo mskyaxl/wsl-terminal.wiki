@@ -3,7 +3,7 @@ Theme files are placed in `etc/themes`.
 
 Right click title bar -> `Options..` -> `Looks`, select `Theme`, then `Apply` or `Save`.
 
-If theme files are not in `usr/share/mintty/themes`, drag and drop theme files to `Theme` edit box, then `Apply` or `Save`.
+If theme files are not in `etc/themes`, drag and drop theme files to `Theme` edit box, then `Apply` or `Save`.
 
 [Some Screenshots.](https://github.com/goreliu/wsl-terminal/wiki/Screenshots)
 
