@@ -1,6 +1,6 @@
 ### 1. Can I use wsl-terminal with cmd.exe/powershell.exe?
 
-No, wsl-terminal only supports Windows Subsystem for Linux (WSL). But if you only want to run a command with cmd.exe or powershell.exe in WSL, [cbwin](https://github.com/goreliu/wsl-terminal#run-windows-programs-in-wsl) may help you.
+No, wsl-terminal only supports Windows Subsystem for Linux (WSL). But if you only want to run a command with cmd.exe or powershell.exe in WSL, /init may help you.
 
 ### 2. Is `Options..` -> `Locale` `Character set` not work?
 
