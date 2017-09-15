@@ -4,7 +4,7 @@ No, wsl-terminal only supports Windows Subsystem for Linux (WSL). But if you onl
 
 ### 2. Is `Options..` -> `Locale` `Character set` not work?
 
-No, wsl-terminal does not pass $LANG to WSL. You can export LANG or LC_* in .bashrc/.zshrc.
+No, wsl-terminal does not pass $LANG to WSL. The default $LANG is en_US.UTF-8, you can export LANG or LC_* in .bashrc/.zshrc to change them.
 
 ### 3. What's the differents between wsl-terminal and [wsltty](https://github.com/mintty/wsltty)?
 
