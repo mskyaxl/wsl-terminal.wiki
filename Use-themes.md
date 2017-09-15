@@ -1,4 +1,4 @@
-Theme files are placed in `usr/share/mintty/themes`.
+Theme files are placed in `etc/themes`.
 
 
 Right click title bar -> `Options..` -> `Looks`, select `Theme`, then `Apply` or `Save`.
