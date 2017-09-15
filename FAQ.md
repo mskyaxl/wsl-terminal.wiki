@@ -10,7 +10,7 @@ No, wsl-terminal does not pass $LANG to WSL, because mintty(or Cygwin) convert z
 
 Well, both of them are based on cygwin/mintty/wslbridge, wsltty is a project of [mintty](https://github.com/mintty), but wsl-terminal is not.
 
-wsl-terminal uses a unix-like directory structure (bin,etc,doc,usr), and doesn't provide an installer. wsltty has an installer.
+wsl-terminal uses a unix-style directory structure (bin,etc,doc,usr), and doesn't provide an installer. wsltty has an installer.
 
 wsl-terminal contains run-wsl-file.exe(can run any .sh/.py/.pl/.php/... script files in wsl-terminal) and vim.exe(can open any text files in vim, support Open With context menu in explorer.exe. vim.exe can be renamed to emacs.exe/nvim.exe/nano.exe/less.exe/... to open files in emacs/nvim/nano/less/...).
 
