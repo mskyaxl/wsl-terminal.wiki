@@ -3,4 +3,6 @@
    - Else if filename is run-wsl-file.exe ...
    - Else ...
 
-2. Write [Use tmux in wsl-terminal](https://github.com/goreliu/wsl-terminal/wiki/Use-tmux-in-wsl-terminal).
+2. add `--wsl --rootfs=/` to mintty, and remove fstab.
+
+3. Write [Use tmux in wsl-terminal](https://github.com/goreliu/wsl-terminal/wiki/Use-tmux-in-wsl-terminal).
