@@ -41,3 +41,6 @@ base16-solarized-dark:
 ![](images/base16-solarized-dark.png)
 
 [Use themes.](https://github.com/goreliu/wsl-terminal/wiki/Use-themes)
+
+[使用主题。](https://github.com/goreliu/wsl-terminal/wiki/Use-themes)
+
