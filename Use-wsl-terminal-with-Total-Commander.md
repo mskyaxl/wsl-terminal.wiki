@@ -1,12 +1,12 @@
 ## Open wsl-terminal in Total Commander
 
-Add this to usercmd.ini:
+Add this to `usercmd.ini`:
 ```
 [em_open_wsl]
 cmd=c:\path\to\wsl-terminal\open-wsl
 ```
 
-And bind a shortcut in wincmd.ini:
+And bind a shortcut in `wincmd.ini`:
 ```
 [Shortcuts]
 ; <key> is
@@ -19,26 +19,28 @@ And bind a shortcut in wincmd.ini:
 
 ## Open files in vim
 
-Open Configuration dialog, Operation -> Edit/View, select vim.exe as Viewer(F3) or Editor(F4).
+Open Configuration dialog, `Operation` -> `Edit/View`, select `vim.exe` as Viewer(F3) or Editor(F4).
 
 ## Run commands on selected files in wsl-terminal
 
-If I want to run md5sum command on selected files and show results in wsl-terminal when I press shift + s, Add this to usercmd.ini:
+Run `md5sum` command on selected files and show results in wsl-terminal when I press `shift` + `s`, add this to `usercmd.ini`:
+
 ```
 [em_md5sum]
 cmd=c:\path\to\wsl-terminal\bin\mintty
 param=-t 'md5sum %S' -e /bin/wslbridge -t bash -c 'md5sum %S; read -n1 -r'
 ```
 
-And bind em_md5sum to S+s in wincmd.ini -> [Shortcuts].
+And bind em_md5sum to `S+s` in `wincmd.ini` -> `[Shortcuts]`.
 
 ## Run commands on the current file and show results in lister
 
-If I want to run ffprobe on video files, and see result in lister.
+Run ffprobe on video files, and see result in lister:
 
 Install AnyCmd plugin: http://totalcmd.net/plugring/anycmd.html
 
 Write a look.sh in wlx/anycmd:
+
 ```
 filename="$(echo /mnt/$@ | tr '\\' '/'|tr -d ':')"
 
