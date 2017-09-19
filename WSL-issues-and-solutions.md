@@ -4,7 +4,8 @@
 % locale-gen
 Generating locales...
   en_US.UTF-8...localedef: ../sysdeps/unix/sysv/linux/spawni.c:368: __spawnix: Assertion `ec >= 0' failed.
-/usr/bin/locale-gen: line 41:   184 Aborted (core dumped) localedef -i $input -c -f $charset -A /usr/share/locale/locale.alias $locale
+/usr/bin/locale-gen: line 41:   
+184 Aborted (core dumped) localedef -i $input -c -f $charset -A /usr/share/locale/locale.alias $locale
 ```
 
 Solution:
