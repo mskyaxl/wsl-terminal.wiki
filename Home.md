@@ -20,7 +20,7 @@
 
 [使用主题](https://github.com/goreliu/wsl-terminal/wiki/Use-themes)
 
-[将 wsl-terminaly 绑定到快捷键](https://github.com/goreliu/wsl-terminal/wiki/Bind-wsl-terminal-to-a-hotkey)
+[将 wsl-terminal 绑定到快捷键](https://github.com/goreliu/wsl-terminal/wiki/Bind-wsl-terminal-to-a-hotkey)
 
 [WSL 的问题以及解决方法](https://github.com/goreliu/wsl-terminal/wiki/WSL-issues-and-solutions)
 
