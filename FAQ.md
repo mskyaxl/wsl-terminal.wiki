@@ -2,11 +2,7 @@
 
 No, wsl-terminal only supports Windows Subsystem for Linux (WSL). But if you only want to run a command with cmd.exe or powershell.exe in WSL, /init may help you.
 
-### 2. Is `Options..` -> `Locale` `Character set` not work?
-
-No, wsl-terminal does not pass LANG to WSL ([reason](https://github.com/mintty/mintty/issues/686)). The default LANG is en_US.UTF-8, you can use `open-wsl -b "-e LANG=xxx"` to change LANG, or export LANG in .bashrc/.zshrc.
-
-### 3. What's the differents between wsl-terminal and [wsltty](https://github.com/mintty/wsltty)?
+### 2. What's the differents between wsl-terminal and [wsltty](https://github.com/mintty/wsltty)?
 
 Well, both of them are based on cygwin/mintty/wslbridge, wsltty is a project of [mintty](https://github.com/mintty), but wsl-terminal is not.
 
