@@ -12,6 +12,7 @@ https://github.com/geoffstokes/base16-mintty
 https://github.com/oumu/mintty-color-schemes
 
 https://github.com/karlin/mintty-colors-solarized
+
 ---
 
 主题文件中 `etc/themes` 目录中。
