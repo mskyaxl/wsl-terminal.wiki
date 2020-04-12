@@ -27,4 +27,4 @@ https://github.com/geoffstokes/base16-mintty
 
 https://github.com/oumu/mintty-color-schemes
 
-https://github.com/PhilipDaniels/mintty/tree/master/themes
+https://github.com/karlin/mintty-colors-solarized
