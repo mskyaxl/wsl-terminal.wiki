@@ -14,4 +14,5 @@ wsl-terminal will use tmux if use_tmux=1 set in etc/wsl-terminal.conf.
 
 ### 3. How to copy code from vim in wsl-terminal then paste to windows app?
 Add the following line in ~/.vimrc
+
 ```set clipboard^=unnamed,unnamedplus```
