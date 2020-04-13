@@ -11,3 +11,7 @@ wsl-terminal uses a unix-style directory structure (bin,etc,doc,usr), and doesn'
 wsl-terminal contains run-wsl-file.exe(can run any .sh/.py/.pl/.php/... script files in wsl-terminal) and vim.exe(can open any text files in vim, support Open With context menu in explorer.exe. vim.exe can be renamed to emacs.exe/nvim.exe/nano.exe/less.exe/... to open files in emacs/nvim/nano/less/...).
 
 wsl-terminal will use tmux if use_tmux=1 set in etc/wsl-terminal.conf.
+
+### 3. How to copy code from vim in wsl-terminal then paste to windows app?
+Add the following line in ~/.vimrc
+```set clipboard^=unnamed,unnamedplus```
